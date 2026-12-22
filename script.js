@@ -5,7 +5,7 @@ const products = [
   {
     name: "FRP Manhole Cover 12x12 inch",
     desc: "Compact size FRP manhole cover & frame, also used as FRP chamber cover / FRP sump cover, ideal for light duty residential drainage lines.",
-    images: ["12X12 front view.png","12X12 separated view.png","12X12 separted back view.png","12X`12 cover front and frame back view.png"]
+    images: ["12X12 front view.png","12X12 separated view.png","12X12 separted back view.png","12X12 cover front and frame back view.png"]
   },
   {
     name: "FRP Manhole Cover 15x15 inch",
